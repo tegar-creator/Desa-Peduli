@@ -1,0 +1,273 @@
+
+/* =====================================
+   RESET DASAR
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* =====================================
+   HALAMAN LOGIN
+===================================== */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #4b71ab;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.login-logo h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+    color: #f8f3f3;
+}
+
+.login-logo p {
+    font-size: 14px;
+    color: #eae5e5;
+    margin-top: 5px;
+}
+
+.login-card-body {
+    padding: 25px;
+}
+
+.login-box-msg {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #818181;
+}
+
+.login-page .input-group-text {
+    background: #f8f9f9;
+}
+
+.login-btn {
+    width: 100%;
+}
+
+.login-links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 18px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.login-error {
+    color: #dc3545;
+    background: #f8d7da;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   HALAMAN PENDAFTARAN
+===================================== */
+
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+    background: #f4f6f9;
+}
+
+.register-box {
+    width: 100%;
+    max-width: 450px;
+}
+
+.register-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.register-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.register-logo h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+    color: #fcfafa;
+}
+
+.register-logo p {
+    font-size: 14px;
+    color: #f7f5f5;
+    margin-top: 5px;
+}
+
+.register-card-body {
+    padding: 25px;
+}
+
+.register-message {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #8f8f8f;
+}
+
+.register-page .form-control,
+.register-page .form-select {
+    min-height: 42px;
+}
+
+.register-page textarea.form-control {
+    min-height: 85px;
+}
+
+.register-btn {
+    width: 100%;
+}
+
+.register-error {
+    color: #dc3545;
+    background: #f8d7da;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 18px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+/* =====================================
+   HALAMAN LUPA PASSWORD
+===================================== */
+
+.forgot-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #f4f6f9;
+}
+
+.forgot-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+.forgot-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.forgot-logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.forgot-logo h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+    color: #faf8f8;
+}
+
+.forgot-logo p {
+    font-size: 14px;
+    color: #f5f2f2;
+    margin-top: 5px;
+}
+
+.forgot-card-body {
+    padding: 25px;
+}
+
+.forgot-message {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #9d9a9a;
+}
+
+.forgot-page .input-group-text {
+    background: #f8f9fa;
+}
+
+.forgot-btn {
+    width: 100%;
+}
+
+.forgot-error {
+    color: #dc3545;
+    background: #f8d7da;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.forgot-link {
+    text-align: center;
+    margin-top: 18px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE HP DAN TABLET
+===================================== */
+
+@media (max-width: 576px) {
+
+    .login-page,
+    .register-page,
+    .forgot-page {
+        padding: 15px;
+    }
+
+    .login-card-body,
+    .register-card-body,
+    .forgot-card-body {
+        padding: 20px;
+    }
+}
