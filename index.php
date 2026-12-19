@@ -15,7 +15,7 @@ if (isset($_SESSION["pesan_login"])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - Desa Peduli+</title>
+    <title>Login - Desa Peduli</title>
 
     <!-- AdminLTE 4 -->
     <link rel="stylesheet" href="Adminlte/css/adminlte.min.css">
